@@ -1,0 +1,310 @@
+{
+    "timestamp": 1774782640.824131,
+    "devices": [
+        {
+            "id": "eba33b2bf14b7fac3cb5zw",
+            "ip": "192.168.3.94",
+            "uuid": "fb7e86766a3c2e76",
+            "active": 2,
+            "encrypt": true,
+            "productKey": "key8u54q9dtru5jw",
+            "token": true,
+            "wf_cfg": true,
+            "clientLink": 3,
+            "name": "Lumiere",
+            "key": "[94Yt;dW`YR05-dG",
+            "mac": "b8:06:0d:05:d2:b9",
+            "ability": 0,
+            "dev_type": "default",
+            "err": "",
+            "type": "default",
+            "dps": {
+                "dps": {
+                    "20": false,
+                    "21": "colour",
+                    "22": 698,
+                    "23": 0,
+                    "24": "00f003e803e8",
+                    "25": "000e0d0000000000000000c80000",
+                    "26": 0,
+                    "34": true
+                }
+            },
+            "origin": "broadcast",
+            "ver": "3.5"
+        },
+        {
+            "id": "ebb3eb65564b2e6350f76e",
+            "ip": "192.168.3.85",
+            "active": 2,
+            "encrypt": true,
+            "productKey": "key8u54q9dtru5jw",
+            "token": true,
+            "wf_cfg": true,
+            "name": "Abajur",
+            "key": "BuB[#BAS2Cxc&+t#",
+            "mac": "a8:80:55:28:8a:8a",
+            "ability": 0,
+            "dev_type": "default",
+            "err": "",
+            "type": "default",
+            "dps": {
+                "dps": {
+                    "20": false,
+                    "21": "white",
+                    "22": 486,
+                    "25": "000e0d0000000000000000c803e8",
+                    "26": 0,
+                    "34": false
+                }
+            },
+            "origin": "broadcast",
+            "ver": "3.4"
+        },
+        {
+            "id": "eb41d12b73093ee968gotc",
+            "ip": "192.168.3.52",
+            "active": 2,
+            "encrypt": true,
+            "productKey": "keytg5kq8gvkv9dh",
+            "name": "Luz 2",
+            "key": "XU!$/LoEsUgKL8rw",
+            "mac": "50:8b:b9:d0:70:1b",
+            "ability": 0,
+            "token": "",
+            "wf_cfg": "",
+            "dev_type": "default",
+            "err": "",
+            "type": "default",
+            "dps": {
+                "dps": {
+                    "20": false,
+                    "21": "colour",
+                    "22": 641,
+                    "23": 0,
+                    "24": "00b103e8005a",
+                    "25": "000e0d0000000000000000c80000",
+                    "26": 0,
+                    "34": true
+                }
+            },
+            "origin": "broadcast",
+            "ver": "3.3"
+        },
+        {
+            "id": "eb687cb635b91df65cxrnc",
+            "ip": "192.168.3.219",
+            "active": 2,
+            "encrypt": true,
+            "productKey": "keyjup78v54myhan",
+            "token": true,
+            "wf_cfg": true,
+            "name": "Tomada Inteligente 16A Wi-Fi",
+            "key": "@/CwuoqWLHglmV:.",
+            "mac": "d8:c8:0c:b7:35:e5",
+            "ability": 0,
+            "dev_type": "default",
+            "err": "",
+            "type": "default",
+            "dps": {
+                "dps": {
+                    "1": false,
+                    "9": 0,
+                    "17": 1,
+                    "18": 0,
+                    "19": 0,
+                    "20": 2160,
+                    "21": 1,
+                    "22": 548,
+                    "23": 27189,
+                    "24": 14627,
+                    "25": 2840,
+                    "26": 0,
+                    "38": "memory",
+                    "39": false,
+                    "42": "",
+                    "43": ""
+                }
+            },
+            "origin": "broadcast",
+            "ver": "3.4"
+        },
+        {
+            "id": "eb04103a3763536801diwz",
+            "ip": "192.168.3.245",
+            "uuid": "d39ab492e6669c7d",
+            "active": 2,
+            "encrypt": true,
+            "productKey": "key8u54q9dtru5jw",
+            "token": true,
+            "wf_cfg": true,
+            "clientLink": 3,
+            "name": "Guarda Roupa 2",
+            "key": "B>4fYY0Jq2Z.!:8f",
+            "mac": "80:64:7c:69:2b:8b",
+            "ability": 0,
+            "dev_type": "default",
+            "err": "",
+            "type": "default",
+            "dps": {
+                "dps": {
+                    "20": false,
+                    "21": "colour",
+                    "22": 499,
+                    "23": 1000,
+                    "24": "00ff03e80170",
+                    "25": "000e0d0000000000000000c80000",
+                    "26": 0,
+                    "34": false
+                }
+            },
+            "origin": "broadcast",
+            "ver": "3.5"
+        },
+        {
+            "id": "ebe5d9ddb4ba033b3dmpx6",
+            "ip": "192.168.3.162",
+            "active": 2,
+            "encrypt": true,
+            "productKey": "wwznmwbb5pfoowvg",
+            "token": true,
+            "wf_cfg": true,
+            "name": "Controle IR mais sensor IR e temperatura",
+            "key": "OO{N}yM@+=yos9HF",
+            "mac": "38:2c:e5:bb:ff:4d",
+            "ability": 0,
+            "dev_type": "default",
+            "err": "No response",
+            "origin": "broadcast",
+            "ver": "3.4"
+        },
+        {
+            "id": "eb518338980ea7980bogdc",
+            "ip": "192.168.3.95",
+            "uuid": "cd5d58371863950c",
+            "active": 2,
+            "encrypt": true,
+            "productKey": "key8u54q9dtru5jw",
+            "token": true,
+            "wf_cfg": true,
+            "clientLink": 3,
+            "name": "L\u00e2mpada Hall",
+            "key": "o8T8FNiY[A$bZg^r",
+            "mac": "4c:a9:19:d0:4b:f7",
+            "ability": 0,
+            "dev_type": "default",
+            "err": "",
+            "type": "default",
+            "dps": {
+                "dps": {
+                    "20": false,
+                    "21": "white",
+                    "22": 10,
+                    "25": "000e0d0000000000000000c803e8",
+                    "26": 0,
+                    "34": false
+                }
+            },
+            "origin": "broadcast",
+            "ver": "3.5"
+        },
+        {
+            "id": "eb9436965d94f1571ciqlu",
+            "ip": "192.168.3.244",
+            "uuid": "355046e3ec55228d",
+            "active": 2,
+            "encrypt": true,
+            "productKey": "key8u54q9dtru5jw",
+            "token": true,
+            "wf_cfg": true,
+            "clientLink": 3,
+            "name": "Guarda. Roupa  1",
+            "key": "JZRKU1>E--qtLn^U",
+            "mac": "d8:c8:0c:26:e9:bc",
+            "ability": 0,
+            "dev_type": "default",
+            "err": "",
+            "type": "default",
+            "dps": {
+                "dps": {
+                    "20": false,
+                    "21": "colour",
+                    "22": 496,
+                    "23": 1000,
+                    "24": "010803e803e8",
+                    "25": "000e0d0000000000000000c80000",
+                    "26": 0,
+                    "34": true
+                }
+            },
+            "origin": "broadcast",
+            "ver": "3.5"
+        },
+        {
+            "id": "ebadc7e891dda09114tpai",
+            "ip": "192.168.3.247",
+            "active": 2,
+            "encrypt": true,
+            "productKey": "keyjnuy4s3kre7m7",
+            "token": true,
+            "wf_cfg": true,
+            "clientLink": 3,
+            "name": "Ventilador",
+            "key": "a00#ckS<GC?O<1ny",
+            "mac": "20:f1:b2:09:e7:e3",
+            "ability": 0,
+            "dev_type": "default",
+            "err": "",
+            "type": "default",
+            "dps": {
+                "dps": {
+                    "1": true,
+                    "9": 0,
+                    "20": 17,
+                    "21": 0,
+                    "22": 0,
+                    "23": 2184,
+                    "24": 1,
+                    "29": 0,
+                    "38": "memory",
+                    "42": "",
+                    "43": "",
+                    "44": "AAAC"
+                }
+            },
+            "origin": "broadcast",
+            "ver": "3.5"
+        },
+        {
+            "id": "eb571e188fd5ab9918c0ri",
+            "ip": "192.168.3.118",
+            "uuid": "27a1be4dcd7a1a27",
+            "active": 2,
+            "encrypt": true,
+            "productKey": "key8u54q9dtru5jw",
+            "token": true,
+            "wf_cfg": true,
+            "clientLink": 3,
+            "name": "Banho",
+            "key": "KC-5u&ie<G&Ut^i1",
+            "mac": "d8:d6:68:b4:17:bd",
+            "ability": 0,
+            "dev_type": "default",
+            "err": "",
+            "type": "default",
+            "dps": {
+                "dps": {
+                    "20": false,
+                    "21": "white",
+                    "22": 1000,
+                    "23": 0,
+                    "24": "013c03e803e8",
+                    "25": "000e0d0000000000000000c80000",
+                    "26": 0
+                }
+            },
+            "origin": "broadcast",
+            "ver": "3.5"
+        }
+    ]
+}

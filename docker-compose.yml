@@ -1,0 +1,12 @@
+services:
+  s7-ac-ha:
+    build: .
+    container_name: s7-ac-ha-app
+    volumes:
+      # Mapeia a pasta local para a pasta do contentor
+      - ./config:/app/config
+    environment:
+      - TZ=America/Recife
+    ports:
+      - "8077:8077"
+    restart: unless-stopped

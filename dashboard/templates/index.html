@@ -1,0 +1,294 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>S7 Smart Home</title>
+    <link rel="apple-touch-icon-precomposed" href="{{ url_for('static', filename='apple-touch-icon.png') }}">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <style>
+        body { 
+            /* Fundo Azul Profundo e Elegante */
+            background: linear-gradient(135deg, #0f172a 0%, #1e3a8a 50%, #172554 100%); 
+            color: white; 
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+            -webkit-tap-highlight-color: transparent;
+        }
+        .glass-card { 
+            background: rgba(30, 58, 138, 0.4); /* Azul translúcido */
+            backdrop-filter: blur(12px); 
+            -webkit-backdrop-filter: blur(12px);
+            border: 1px solid rgba(96, 165, 250, 0.2); 
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+        }
+        .btn-press:active { transform: scale(0.92); }
+        .transition-all { transition: all 0.3s ease; }
+    </style>
+</head>
+<body class="flex items-center justify-center min-h-screen p-4">
+    
+    <div class="w-full max-w-sm space-y-5">
+        
+        <div class="flex gap-4">
+            <div class="glass-card flex-1 p-4 rounded-2xl text-center">
+                <p class="text-[11px] uppercase tracking-widest text-blue-300 font-bold mb-1">Interna (Quarto)</p>
+                <div class="text-3xl font-bold text-cyan-300 drop-shadow-md" id="temp-interna">--°</div>
+            </div>
+            <div class="glass-card flex-1 p-4 rounded-2xl text-center">
+                <p class="text-[11px] uppercase tracking-widest text-blue-300 font-bold mb-1">Externa (Recife)</p>
+                <div class="text-3xl font-bold text-orange-400 drop-shadow-md" id="temp-externa">--°</div>
+            </div>
+        </div>
+
+        <div class="glass-card p-6 rounded-[2rem] relative text-center">
+            
+            <div class="mb-4">
+                <span class="text-sm font-bold text-blue-200 uppercase tracking-widest">Fujitsu Inverter</span>
+                <p id="status-ac-texto" class="text-xs text-white/50 mt-1 uppercase font-bold tracking-wider">Verificando status...</p>
+            </div>
+            
+            <div class="py-2">
+                <h2 class="text-[5.5rem] leading-none font-black drop-shadow-xl" id="temp-alvo">--°</h2>
+            </div>
+
+            <div class="flex justify-center gap-6 mt-4 mb-8">
+                <button onclick="mudarTemp('down')" class="btn-press w-14 h-14 rounded-full bg-blue-600 hover:bg-blue-500 border-2 border-blue-400 text-3xl font-bold shadow-[0_0_15px_rgba(37,99,235,0.5)] flex items-center justify-center transition-all">-</button>
+                <button onclick="mudarTemp('up')" class="btn-press w-14 h-14 rounded-full bg-blue-600 hover:bg-blue-500 border-2 border-blue-400 text-3xl font-bold shadow-[0_0_15px_rgba(37,99,235,0.5)] flex items-center justify-center transition-all">+</button>
+            </div>
+
+            <div class="flex gap-3">
+                <button onclick="acaoAC('ligar')" id="btn-ligar" class="btn-press flex-1 bg-green-500 hover:bg-green-400 text-white font-bold py-4 rounded-xl shadow-[0_0_20px_rgba(34,197,94,0.4)] transition-all opacity-50">
+                    <div class="flex items-center justify-center gap-2">
+                        <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="3" d="M13 10V3L4 14h7v7l9-11h-7z"/></svg>
+                        LIGAR
+                    </div>
+                </button>
+                <button onclick="acaoAC('desligar')" id="btn-desligar" class="btn-press flex-1 bg-red-500 hover:bg-red-400 text-white font-bold py-4 rounded-xl shadow-[0_0_20px_rgba(239,68,68,0.4)] transition-all opacity-50">
+                    <div class="flex items-center justify-center gap-2">
+                        <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="3" d="M10 14l2-2m0 0l2-2m-2 2l-2-2m2 2l2 2m7-2a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
+                        DESLIGAR
+                    </div>
+                </button>
+            </div>
+        </div>
+
+        <div class="glass-card p-5 rounded-3xl flex flex-col gap-4">
+            
+            <div class="flex items-center justify-between">
+                <div class="flex items-center gap-3">
+                    <div class="bg-blue-900/50 p-3 rounded-2xl text-2xl border border-blue-400/20">🌬️</div>
+                    <div>
+                        <h3 class="font-bold text-lg text-white">ventilador</h3>
+                        <p class="text-[10px] text-blue-300 uppercase tracking-widest font-bold">Tomada Inteligente</p>
+                    </div>
+                </div>
+                <button onclick="acaoVent()" id="btn-vent" class="btn-press bg-gray-500 text-white font-bold py-3 px-6 rounded-xl shadow-lg transition-all flex items-center justify-center w-32">
+                    <i id="vent-icon" data-lucide="refresh-cw" class="animate-spin w-5 h-5"></i>
+                </button>
+            </div>
+            
+            <div class="border-t border-blue-400/20 w-full"></div>
+
+            <div class="flex items-center justify-between">
+                <div class="flex items-center gap-3">
+                    <div class="bg-blue-900/50 p-3 rounded-2xl text-2xl border border-blue-400/20">🔌</div>
+                    <div>
+                        <h3 class="font-bold text-lg text-white">Tomada</h3>
+                        <p class="text-[10px] text-blue-300 uppercase tracking-widest font-bold">Tomada Inteligente</p>
+                    </div>
+                </div>
+                <button onclick="acaoTomada()" id="btn-tomada" class="btn-press bg-gray-500 text-white font-bold py-3 px-6 rounded-xl shadow-lg transition-all flex items-center justify-center w-32">
+                    <i id="tomada-icon" data-lucide="refresh-cw" class="animate-spin w-5 h-5"></i>
+                </button>
+            </div>
+
+        </div>
+        
+    </div>
+
+    <script>
+        // Variáveis para guardar o estado atual e evitar cliques duplicados
+        let estadoAtualAC = false;
+        let estadoAtualVent = false; // Assumimos desligado até a API responder
+        let estadoAtualTomada = false;
+
+        async function carregarDados() {
+            try {
+                // Busca Externa
+                const resExt = await fetch('api/ext/temperatura');
+                if (resExt.ok) {
+                    const dataExt = await resExt.json();
+                    document.getElementById('temp-externa').innerText = dataExt.temperatura + "°";
+                }
+            } catch (e) {
+                console.error("Erro ao carregar temp externa", e);
+            }
+
+            try {
+                // Busca Interna e Status do AC
+                const resAc = await fetch('api/ac/status');
+                if (resAc.ok) {
+                    const dataAc = await resAc.json();
+                    
+                    const tInt = document.getElementById('temp-interna');
+                    if (dataAc.temperatura_interna === "offline") {
+                        tInt.innerText = "offline";
+                        tInt.className = "text-xl mt-3 font-semibold text-blue-300/20 transition-all";
+                    } else {
+                        tInt.innerText = dataAc.temperatura_interna + "°";
+                        tInt.className = "text-3xl font-bold text-cyan-300 drop-shadow-md transition-all";
+                    }
+                    
+                    document.getElementById('temp-alvo').innerText = dataAc.temperatura_atual + "°";
+                    atualizarUI_AC(dataAc.ligado);
+                } else {
+                    throw new Error("Erro na resposta AC");
+                }
+            } catch (e) {
+                console.error("Erro ao carregar status AC", e);
+                const statusTexto = document.getElementById('status-ac-texto');
+                statusTexto.innerText = "Falha no status AC";
+                statusTexto.className = "text-xs text-red-500 mt-1 uppercase font-bold tracking-wider";
+            }
+
+            try {
+                // Busca Status do Ventilador
+                const resVent = await fetch('api/vent/status');
+                if (resVent.ok) {
+                    const dataVent = await resVent.json();
+                    atualizarUI_Vent(dataVent.ligado);
+                }
+            } catch (e) {
+                console.error("Erro ao carregar status do vent", e);
+            }
+
+            try {
+                // Busca Status da Tomada
+                const resTom = await fetch('api/tomada/status');
+                if (resTom.ok) {
+                    const dataTom = await resTom.json();
+                    atualizarUI_Tomada(dataTom.ligado);
+                }
+            } catch (e) {
+                console.error("Erro ao carregar status da tomada", e);
+            }
+        }
+
+        // Lógica Inteligente dos Botões Verde e Vermelho
+        async function acaoAC(acaoDesejada) {
+            if (acaoDesejada === 'ligar' && estadoAtualAC === true) return;
+            if (acaoDesejada === 'desligar' && estadoAtualAC === false) return;
+
+            try {
+                const res = await fetch('api/ac/toggle', { method: 'POST' });
+                if (res.ok) {
+                    const data = await res.json();
+                    atualizarUI_AC(data.ligado);
+                }
+            } catch (e) {
+                console.error("Erro ao alternar status do AC", e);
+            }
+        }
+
+        async function mudarTemp(direcao) {
+            const endpoint = direcao === 'up' ? 'api/ac/temp-up' : 'api/ac/temp-down';
+            try {
+                const res = await fetch(endpoint, { method: 'POST' });
+                if (res.ok) {
+                    const data = await res.json();
+                    if (data.status === "sucesso") {
+                        document.getElementById('temp-alvo').innerText = data.temperatura + "°";
+                        atualizarUI_AC(true);
+                    }
+                }
+            } catch (e) {
+                console.error("Erro ao mudar temperatura", e);
+            }
+        }
+
+        // Lógica do Ventilador
+        async function acaoVent() {
+            try {
+                const res = await fetch('api/vent/toggle', { method: 'POST' });
+                if (res.ok) {
+                    const data = await res.json();
+                    atualizarUI_Vent(data.ligado);
+                }
+            } catch (e) {
+                console.error("Erro ao alternar status do vent", e);
+            }
+        }
+
+        // Lógica da Tomada
+        async function acaoTomada() {
+            try {
+                const res = await fetch('api/tomada/toggle', { method: 'POST' });
+                if (res.ok) {
+                    const data = await res.json();
+                    atualizarUI_Tomada(data.ligado);
+                }
+            } catch (e) {
+                console.error("Erro ao alternar status da tomada", e);
+            }
+        }
+
+        // Atualiza a interface visual do AC
+        function atualizarUI_AC(ligado) {
+            estadoAtualAC = ligado;
+            const btnLigar = document.getElementById('btn-ligar');
+            const btnDesligar = document.getElementById('btn-desligar');
+            const statusTexto = document.getElementById('status-ac-texto');
+
+            if (ligado) {
+                statusTexto.innerText = "LIGADO";
+                statusTexto.classList.replace('text-white/50', 'text-green-400');
+                // Deixa o botão Vermelho brilhante (pronto pra desligar) e o Verde apagado
+                btnDesligar.classList.remove('opacity-50', 'scale-95');
+                btnLigar.classList.add('opacity-50', 'scale-95');
+            } else {
+                statusTexto.innerText = "DESLIGADO";
+                statusTexto.classList.replace('text-green-400', 'text-white/50');
+                // Deixa o botão Verde brilhante (pronto pra ligar) e o Vermelho apagado
+                btnLigar.classList.remove('opacity-50', 'scale-95');
+                btnDesligar.classList.add('opacity-50', 'scale-95');
+            }
+        }
+
+        // Atualiza a interface visual do Ventilador
+        function atualizarUI_Vent(ligado) {
+            estadoAtualVent = ligado;
+            const btn = document.getElementById('btn-vent');
+            
+            if (ligado) {
+                btn.innerText = "DESLIGAR";
+                btn.className = "btn-press bg-red-500 hover:bg-red-400 text-white font-bold py-3 px-6 rounded-xl shadow-[0_0_15px_rgba(239,68,68,0.4)] transition-all w-32 flex items-center justify-center";
+            } else {
+                btn.innerText = "LIGAR";
+                btn.className = "btn-press bg-green-500 hover:bg-green-400 text-white font-bold py-3 px-6 rounded-xl shadow-[0_0_15px_rgba(34,197,94,0.4)] transition-all w-32 flex items-center justify-center";
+            }
+        }
+
+        // Atualiza a interface visual da Tomada
+        function atualizarUI_Tomada(ligado) {
+            estadoAtualTomada = ligado;
+            const btn = document.getElementById('btn-tomada');
+            
+            if (ligado) {
+                btn.innerText = "DESLIGAR";
+                btn.className = "btn-press bg-red-500 hover:bg-red-400 text-white font-bold py-3 px-6 rounded-xl shadow-[0_0_15px_rgba(239,68,68,0.4)] transition-all w-32 flex items-center justify-center";
+            } else {
+                btn.innerText = "LIGAR";
+                btn.className = "btn-press bg-green-500 hover:bg-green-400 text-white font-bold py-3 px-6 rounded-xl shadow-[0_0_15px_rgba(34,197,94,0.4)] transition-all w-32 flex items-center justify-center";
+            }
+        }
+
+        // Inicia e checa a cada 30 segundos (30000ms) para ficar bem responsivo
+        carregarDados();
+        setInterval(carregarDados, 30000);
+        
+        // Inicializa os ícones Lucide
+        lucide.createIcons();
+    </script>
+</body>
+</html>

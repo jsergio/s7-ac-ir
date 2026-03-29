@@ -1,0 +1,738 @@
+{
+    "result": [
+        {
+            "active_time": 1771621327,
+            "biz_type": 18,
+            "category": "infrared_ac",
+            "create_time": 1771621327,
+            "icon": "smart/ir/icon/9knfrm4eawao.png",
+            "id": "eb78173be956e68017ymsp",
+            "ip": "",
+            "lat": "",
+            "local_key": "OO{N}yM@+=yos9HF",
+            "lon": "",
+            "model": "",
+            "name": "ar",
+            "node_id": "e09ea4a437936da4",
+            "online": true,
+            "owner_id": "234926355",
+            "product_id": "1ysk04",
+            "product_name": "Air Conditioner",
+            "sub": true,
+            "time_zone": "-03:00",
+            "uid": "az1739893123782gyhQQ",
+            "update_time": 1774700835,
+            "uuid": "eb78173be956e68017ymsp"
+        },
+        {
+            "active_time": 1771621193,
+            "biz_type": 18,
+            "category": "wsdykq",
+            "create_time": 1771619151,
+            "icon": "smart/icon/ay1567555651860YRUh5/9a856f035d1f95af09731e37ae0c6b28.jpg",
+            "id": "ebe5d9ddb4ba033b3dmpx6",
+            "ip": "179.181.98.181",
+            "lat": "-8.06",
+            "local_key": "OO{N}yM@+=yos9HF",
+            "lon": "-34.89",
+            "model": "SCREEM+IR",
+            "name": "Controle IR mais sensor IR e temperatura\t",
+            "online": true,
+            "owner_id": "234926355",
+            "product_id": "wwznmwbb5pfoowvg",
+            "product_name": "IR control",
+            "sub": false,
+            "time_zone": "-03:00",
+            "uid": "az1739893123782gyhQQ",
+            "update_time": 1774700835,
+            "uuid": "4d7ab28f294de191"
+        },
+        {
+            "active_time": 1771015473,
+            "biz_type": 18,
+            "category": "dj",
+            "create_time": 1771015473,
+            "icon": "smart/icon/ay15431996119293jn9C/ceaaf9d427e6c2dd0f41c8bb4bf00be8.png",
+            "id": "ebb3eb65564b2e6350f76e",
+            "ip": "179.181.98.181",
+            "lat": "-8.06",
+            "local_key": "BuB[#BAS2Cxc&+t#",
+            "lon": "-34.89",
+            "model": "",
+            "name": "Abajur",
+            "online": true,
+            "owner_id": "234926355",
+            "product_id": "kmradbddycbq8ssv",
+            "product_name": "Smart L\u00e2mpada Lite Wi-fi",
+            "status": [
+                {
+                    "code": "switch_led",
+                    "value": false
+                },
+                {
+                    "code": "work_mode",
+                    "value": "white"
+                },
+                {
+                    "code": "bright_value_v2",
+                    "value": 486
+                },
+                {
+                    "code": "scene_data_v2",
+                    "value": "{\"scene_num\":1,\"scene_units\":[{\"bright\":200,\"h\":0,\"s\":0,\"temperature\":1000,\"unit_change_mode\":\"static\",\"unit_gradient_duration\":13,\"unit_switch_duration\":14,\"v\":0}]}"
+                },
+                {
+                    "code": "countdown_1",
+                    "value": 0
+                },
+                {
+                    "code": "control_data",
+                    "value": ""
+                },
+                {
+                    "code": "sleep_mode",
+                    "value": "AAA="
+                },
+                {
+                    "code": "wakeup_mode",
+                    "value": "AAA="
+                },
+                {
+                    "code": "power_memory",
+                    "value": "AAEAAAAAAAAB5gPo"
+                },
+                {
+                    "code": "do_not_disturb",
+                    "value": false
+                }
+            ],
+            "sub": false,
+            "time_zone": "-03:00",
+            "uid": "az1739893123782gyhQQ",
+            "update_time": 1774677352,
+            "uuid": "be7a327b7a45e3a7"
+        },
+        {
+            "active_time": 1757008745,
+            "biz_type": 18,
+            "category": "cz",
+            "create_time": 1757008745,
+            "icon": "smart/program_category_icon/cz.png",
+            "id": "eb687cb635b91df65cxrnc",
+            "ip": "179.181.99.73",
+            "lat": "-8.06",
+            "local_key": "@/CwuoqWLHglmV:.",
+            "lon": "-34.89",
+            "model": "TW-BR novo",
+            "name": "Tomada Inteligente 16A Wi-Fi",
+            "online": true,
+            "owner_id": "234926355",
+            "product_id": "nlqc2zwgpjypop2p",
+            "product_name": "Tomada Inteligente 16A Wi-Fi",
+            "status": [
+                {
+                    "code": "switch_1",
+                    "value": false
+                },
+                {
+                    "code": "countdown_1",
+                    "value": 0
+                },
+                {
+                    "code": "add_ele",
+                    "value": 1
+                },
+                {
+                    "code": "cur_current",
+                    "value": 0
+                },
+                {
+                    "code": "cur_power",
+                    "value": 0
+                },
+                {
+                    "code": "cur_voltage",
+                    "value": 2160
+                },
+                {
+                    "code": "voltage_coe",
+                    "value": 548
+                },
+                {
+                    "code": "electric_coe",
+                    "value": 27189
+                },
+                {
+                    "code": "power_coe",
+                    "value": 14627
+                },
+                {
+                    "code": "electricity_coe",
+                    "value": 2840
+                },
+                {
+                    "code": "fault",
+                    "value": 0
+                },
+                {
+                    "code": "relay_status",
+                    "value": "last"
+                },
+                {
+                    "code": "overcharge_switch",
+                    "value": false
+                },
+                {
+                    "code": "cycle_time",
+                    "value": ""
+                },
+                {
+                    "code": "random_time",
+                    "value": ""
+                }
+            ],
+            "sub": false,
+            "time_zone": "-03:00",
+            "uid": "az1739893123782gyhQQ",
+            "update_time": 1774651312,
+            "uuid": "4165aefbd747296a"
+        },
+        {
+            "active_time": 1772217968,
+            "biz_type": 18,
+            "category": "dj",
+            "create_time": 1772217968,
+            "icon": "smart/icon/ay1558112358719AC47M/642df18c51a60dd5c98c0f624940c72c.png",
+            "id": "eb9436965d94f1571ciqlu",
+            "ip": "179.181.98.181",
+            "lat": "-8.06",
+            "local_key": "JZRKU1>E--qtLn^U",
+            "lon": "-34.89",
+            "model": "SLAMP1",
+            "name": "Guarda. Roupa  1",
+            "online": true,
+            "owner_id": "234926355",
+            "product_id": "cixy3k7xshu3atw2",
+            "product_name": "L\u00e2mpada 12W",
+            "status": [
+                {
+                    "code": "switch_led",
+                    "value": false
+                },
+                {
+                    "code": "work_mode",
+                    "value": "colour"
+                },
+                {
+                    "code": "bright_value_v2",
+                    "value": 496
+                },
+                {
+                    "code": "temp_value_v2",
+                    "value": 1000
+                },
+                {
+                    "code": "colour_data_v2",
+                    "value": "{\"h\":264,\"s\":1000,\"v\":1000}"
+                },
+                {
+                    "code": "scene_data_v2",
+                    "value": "{\"scene_num\":1,\"scene_units\":[{\"bright\":200,\"h\":0,\"s\":0,\"temperature\":0,\"unit_change_mode\":\"static\",\"unit_gradient_duration\":13,\"unit_switch_duration\":14,\"v\":0}]}"
+                },
+                {
+                    "code": "countdown_1",
+                    "value": 0
+                },
+                {
+                    "code": "music_data",
+                    "value": ""
+                },
+                {
+                    "code": "control_data",
+                    "value": ""
+                },
+                {
+                    "code": "rhythm_mode",
+                    "value": "AAAAAAA="
+                },
+                {
+                    "code": "sleep_mode",
+                    "value": "AAA="
+                },
+                {
+                    "code": "wakeup_mode",
+                    "value": "AAA="
+                },
+                {
+                    "code": "power_memory",
+                    "value": "AAEBXQPoAG0B8APo"
+                },
+                {
+                    "code": "do_not_disturb",
+                    "value": true
+                },
+                {
+                    "code": "cycle_timing",
+                    "value": "AAAA"
+                },
+                {
+                    "code": "random_timing",
+                    "value": "AAAA"
+                }
+            ],
+            "sub": false,
+            "time_zone": "-03:00",
+            "uid": "az1739893123782gyhQQ",
+            "update_time": 1774651311,
+            "uuid": "355046e3ec55228d"
+        },
+        {
+            "active_time": 1770514896,
+            "biz_type": 18,
+            "category": "dj",
+            "create_time": 1725193160,
+            "icon": "smart/icon/ay1546425778531nm5KI/2145137dfe89b8212b308749f92895ec.png",
+            "id": "eba33b2bf14b7fac3cb5zw",
+            "ip": "179.181.98.181",
+            "lat": "-8.06",
+            "local_key": "[94Yt;dW`YR05-dG",
+            "lon": "-34.89",
+            "model": "",
+            "name": "Lumiere",
+            "online": true,
+            "owner_id": "234926355",
+            "product_id": "egea4igy0fzbvacn",
+            "product_name": "Smart L\u00e2mpada Wi-Fi",
+            "status": [
+                {
+                    "code": "switch_led",
+                    "value": false
+                },
+                {
+                    "code": "work_mode",
+                    "value": "colour"
+                },
+                {
+                    "code": "bright_value_v2",
+                    "value": 698
+                },
+                {
+                    "code": "temp_value_v2",
+                    "value": 0
+                },
+                {
+                    "code": "colour_data_v2",
+                    "value": "{\"h\":240,\"s\":1000,\"v\":1000}"
+                },
+                {
+                    "code": "scene_data_v2",
+                    "value": "{\"scene_num\":1,\"scene_units\":[{\"bright\":200,\"h\":0,\"s\":0,\"temperature\":0,\"unit_change_mode\":\"static\",\"unit_gradient_duration\":13,\"unit_switch_duration\":14,\"v\":0}]}"
+                },
+                {
+                    "code": "countdown_1",
+                    "value": 0
+                },
+                {
+                    "code": "music_data",
+                    "value": ""
+                },
+                {
+                    "code": "control_data",
+                    "value": ""
+                },
+                {
+                    "code": "power_memory",
+                    "value": "AAEAAAPoA+gD6AAA"
+                },
+                {
+                    "code": "do_not_disturb",
+                    "value": true
+                }
+            ],
+            "sub": false,
+            "time_zone": "-03:00",
+            "uid": "az1739893123782gyhQQ",
+            "update_time": 1774651311,
+            "uuid": "fb7e86766a3c2e76"
+        },
+        {
+            "active_time": 1745611292,
+            "biz_type": 18,
+            "category": "dj",
+            "create_time": 1725308413,
+            "icon": "smart/icon/ay15431996119293jn9C/ceaaf9d427e6c2dd0f41c8bb4bf00be8.png",
+            "id": "eb518338980ea7980bogdc",
+            "ip": "179.144.38.175",
+            "lat": "-8.06",
+            "local_key": "o8T8FNiY[A$bZg^r",
+            "lon": "-34.89",
+            "model": "",
+            "name": "L\u00e2mpada Hall",
+            "online": true,
+            "owner_id": "234926355",
+            "product_id": "kmradbddycbq8ssv",
+            "product_name": "Smart L\u00e2mpada Lite Wi-fi",
+            "status": [
+                {
+                    "code": "switch_led",
+                    "value": false
+                },
+                {
+                    "code": "work_mode",
+                    "value": "white"
+                },
+                {
+                    "code": "bright_value_v2",
+                    "value": 10
+                },
+                {
+                    "code": "scene_data_v2",
+                    "value": "{\"scene_num\":1,\"scene_units\":[{\"bright\":200,\"h\":0,\"s\":0,\"temperature\":1000,\"unit_change_mode\":\"static\",\"unit_gradient_duration\":13,\"unit_switch_duration\":14,\"v\":0}]}"
+                },
+                {
+                    "code": "countdown_1",
+                    "value": 0
+                },
+                {
+                    "code": "control_data",
+                    "value": ""
+                },
+                {
+                    "code": "sleep_mode",
+                    "value": "AAA="
+                },
+                {
+                    "code": "wakeup_mode",
+                    "value": "AAA="
+                },
+                {
+                    "code": "power_memory",
+                    "value": "AAEAAAAAAAAACgPo"
+                },
+                {
+                    "code": "do_not_disturb",
+                    "value": false
+                }
+            ],
+            "sub": false,
+            "time_zone": "-03:00",
+            "uid": "az1739893123782gyhQQ",
+            "update_time": 1774651311,
+            "uuid": "cd5d58371863950c"
+        },
+        {
+            "active_time": 1771598034,
+            "biz_type": 18,
+            "category": "dj",
+            "create_time": 1771598034,
+            "icon": "smart/icon/ay1558112358719AC47M/1212674ce80705fbcc7ab6745fd5e828.png",
+            "id": "eb571e188fd5ab9918c0ri",
+            "ip": "179.181.98.181",
+            "lat": "-8.06",
+            "local_key": "KC-5u&ie<G&Ut^i1",
+            "lon": "-34.89",
+            "model": "SMAL2US1",
+            "name": "Banho",
+            "online": true,
+            "owner_id": "234926355",
+            "product_id": "hgxexzlmz6mabiqx",
+            "product_name": "L\u00e2mpada Steck 12W",
+            "status": [
+                {
+                    "code": "switch_led",
+                    "value": false
+                },
+                {
+                    "code": "work_mode",
+                    "value": "white"
+                },
+                {
+                    "code": "bright_value_v2",
+                    "value": 1000
+                },
+                {
+                    "code": "temp_value_v2",
+                    "value": 0
+                },
+                {
+                    "code": "colour_data_v2",
+                    "value": "{\"h\":316,\"s\":1000,\"v\":1000}"
+                },
+                {
+                    "code": "scene_data_v2",
+                    "value": "{\"scene_num\":1,\"scene_units\":[{\"bright\":200,\"h\":0,\"s\":0,\"temperature\":0,\"unit_change_mode\":\"static\",\"unit_gradient_duration\":13,\"unit_switch_duration\":14,\"v\":0}]}"
+                },
+                {
+                    "code": "countdown_1",
+                    "value": 0
+                },
+                {
+                    "code": "music_data",
+                    "value": ""
+                },
+                {
+                    "code": "control_data",
+                    "value": ""
+                },
+                {
+                    "code": "rhythm_mode",
+                    "value": "AAAAAAA="
+                },
+                {
+                    "code": "sleep_mode",
+                    "value": "AAA="
+                },
+                {
+                    "code": "wakeup_mode",
+                    "value": "AAA="
+                },
+                {
+                    "code": "cycle_timing",
+                    "value": "AAAA"
+                },
+                {
+                    "code": "random_timing",
+                    "value": "AAAA"
+                }
+            ],
+            "sub": false,
+            "time_zone": "-03:00",
+            "uid": "az1739893123782gyhQQ",
+            "update_time": 1774651310,
+            "uuid": "27a1be4dcd7a1a27"
+        },
+        {
+            "active_time": 1745611958,
+            "biz_type": 18,
+            "category": "dj",
+            "create_time": 1706911668,
+            "icon": "smart/icon/ay1546425778531nm5KI/5042cb632711438f355ce344a1bad399.png",
+            "id": "eb41d12b73093ee968gotc",
+            "ip": "179.144.38.175",
+            "lat": "-8.06",
+            "local_key": "XU!$/LoEsUgKL8rw",
+            "lon": "-34.89",
+            "model": "",
+            "name": "Luz 2",
+            "online": true,
+            "owner_id": "234926355",
+            "product_id": "97jzv6zysedaddxc",
+            "product_name": "Smart L\u00e2mpada Wi-Fi",
+            "status": [
+                {
+                    "code": "switch_led",
+                    "value": false
+                },
+                {
+                    "code": "work_mode",
+                    "value": "colour"
+                },
+                {
+                    "code": "bright_value_v2",
+                    "value": 641
+                },
+                {
+                    "code": "temp_value_v2",
+                    "value": 0
+                },
+                {
+                    "code": "colour_data_v2",
+                    "value": "{\"h\":177,\"s\":1000,\"v\":90}"
+                },
+                {
+                    "code": "scene_data_v2",
+                    "value": "{\"scene_num\":1,\"scene_units\":[{\"bright\":200,\"h\":0,\"s\":0,\"temperature\":0,\"unit_change_mode\":\"static\",\"unit_gradient_duration\":13,\"unit_switch_duration\":14,\"v\":0}]}"
+                },
+                {
+                    "code": "countdown_1",
+                    "value": 0
+                },
+                {
+                    "code": "music_data",
+                    "value": ""
+                },
+                {
+                    "code": "control_data",
+                    "value": ""
+                },
+                {
+                    "code": "power_memory",
+                    "value": "AAEAAAPoA+gD6AAA"
+                },
+                {
+                    "code": "do_not_disturb",
+                    "value": true
+                }
+            ],
+            "sub": false,
+            "time_zone": "-03:00",
+            "uid": "az1739893123782gyhQQ",
+            "update_time": 1774651310,
+            "uuid": "65a3cf47f0cc4791"
+        },
+        {
+            "active_time": 1774621380,
+            "biz_type": 18,
+            "category": "tdq",
+            "create_time": 1774542321,
+            "icon": "smart/icon/bay1677130922441Tlce/e20919d47fc7e35c12cfdaa2648baae4.png",
+            "id": "ebadc7e891dda09114tpai",
+            "ip": "179.144.39.55",
+            "lat": "-8.06",
+            "local_key": "a00#ckS<GC?O<1ny",
+            "lon": "-34.89",
+            "model": "",
+            "name": "Ventilador",
+            "online": true,
+            "owner_id": "234926355",
+            "product_id": "m4jtkjc43ltrilru",
+            "product_name": "T34-Smart Plug+",
+            "status": [
+                {
+                    "code": "switch_1",
+                    "value": true
+                },
+                {
+                    "code": "countdown_1",
+                    "value": 0
+                },
+                {
+                    "code": "add_ele",
+                    "value": 17
+                },
+                {
+                    "code": "cur_current",
+                    "value": 0
+                },
+                {
+                    "code": "cur_power",
+                    "value": 0
+                },
+                {
+                    "code": "cur_voltage",
+                    "value": 2184
+                },
+                {
+                    "code": "test_bit",
+                    "value": 1
+                },
+                {
+                    "code": "fault",
+                    "value": 0
+                },
+                {
+                    "code": "relay_status",
+                    "value": "2"
+                },
+                {
+                    "code": "random_time",
+                    "value": ""
+                },
+                {
+                    "code": "cycle_time",
+                    "value": ""
+                },
+                {
+                    "code": "switch_inching",
+                    "value": "AAAC"
+                }
+            ],
+            "sub": false,
+            "time_zone": "-03:00",
+            "uid": "az1739893123782gyhQQ",
+            "update_time": 1774651307,
+            "uuid": "cdf296ce12b8bc40"
+        },
+        {
+            "active_time": 1772218126,
+            "biz_type": 18,
+            "category": "dj",
+            "create_time": 1772218126,
+            "icon": "smart/icon/ay1546425778531nm5KI/ac5c3a460132559e95a4b8869ae39a0a.png",
+            "id": "eb04103a3763536801diwz",
+            "ip": "179.181.98.181",
+            "lat": "-8.06",
+            "local_key": "B>4fYY0Jq2Z.!:8f",
+            "lon": "-34.89",
+            "model": "PSBAM",
+            "name": "Guarda Roupa 2",
+            "online": true,
+            "owner_id": "234926355",
+            "product_id": "gr0mjaszgtipbrha",
+            "product_name": "Smart L\u00e2mpada Wi-Fi RGB+",
+            "status": [
+                {
+                    "code": "switch_led",
+                    "value": false
+                },
+                {
+                    "code": "work_mode",
+                    "value": "colour"
+                },
+                {
+                    "code": "bright_value_v2",
+                    "value": 499
+                },
+                {
+                    "code": "temp_value_v2",
+                    "value": 1000
+                },
+                {
+                    "code": "colour_data_v2",
+                    "value": "{\"h\":255,\"s\":1000,\"v\":368}"
+                },
+                {
+                    "code": "scene_data_v2",
+                    "value": "{\"scene_num\":1,\"scene_units\":[{\"bright\":200,\"h\":0,\"s\":0,\"temperature\":0,\"unit_change_mode\":\"static\",\"unit_gradient_duration\":13,\"unit_switch_duration\":14,\"v\":0}]}"
+                },
+                {
+                    "code": "countdown_1",
+                    "value": 0
+                },
+                {
+                    "code": "music_data",
+                    "value": ""
+                },
+                {
+                    "code": "control_data",
+                    "value": ""
+                },
+                {
+                    "code": "rhythm_mode",
+                    "value": "AAAAAAA="
+                },
+                {
+                    "code": "sleep_mode",
+                    "value": "AAA="
+                },
+                {
+                    "code": "wakeup_mode",
+                    "value": "AAA="
+                },
+                {
+                    "code": "power_memory",
+                    "value": "AAEA/wPoAXAB8wPo"
+                },
+                {
+                    "code": "do_not_disturb",
+                    "value": false
+                }
+            ],
+            "sub": false,
+            "time_zone": "-03:00",
+            "uid": "az1739893123782gyhQQ",
+            "update_time": 1774651188,
+            "uuid": "d39ab492e6669c7d"
+        }
+    ],
+    "success": true,
+    "t": 1774782620719,
+    "tid": "e00bb67f2b5f11f19b4fc64aa2d73e52",
+    "file": {
+        "name": "tuya-raw.json",
+        "description": "Full raw list of Tuya devices.",
+        "account": "37hdc3sdta399he7ph7p",
+        "date": "2026-03-29T08:10:20.811770",
+        "tinytuya": "1.17.4"
+    }
+}

@@ -1,0 +1,42 @@
+[*] Validando alcance do Hub AC no IP: 192.168.3.162...
+✅ Hub AC IP local e porta respondendo OK!
+[*] ControleAC inicializado. Key: OO{N***
+[*] TomadaSmart inicializado. Key: a00#***
+[*] TomadaSmart inicializado. Key: PREE***
+✅ Background Poller nativo iniciado para o Hub AC (15s).
+✅ Dispositivos inicializados com sucesso via TOML.
+
+--- 🚀 S7 SMART HOME SERVER INICIADO ---
+Acesse no iPhone/Dell: http://192.168.3.236:8077
+Monitorando Recife para temperatura externa...
+------------------------------------------
+
+ * Serving Flask app 'app'
+ * Debug mode: on
+WARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:8077
+ * Running on http://192.168.3.236:8077
+Press CTRL+C to quit
+ * Restarting with stat
+[*] Validando alcance do Hub AC no IP: 192.168.3.162...
+✅ Hub AC IP local e porta respondendo OK!
+[*] ControleAC inicializado. Key: OO{N***
+[*] TomadaSmart inicializado. Key: a00#***
+[*] TomadaSmart inicializado. Key: PREE***
+✅ Background Poller nativo iniciado para o Hub AC (15s).
+✅ Dispositivos inicializados com sucesso via TOML.
+
+--- 🚀 S7 SMART HOME SERVER INICIADO ---
+Acesse no iPhone/Dell: http://192.168.3.236:8077
+Monitorando Recife para temperatura externa...
+------------------------------------------
+
+ * Debugger is active!
+ * Debugger PIN: 118-726-492
+127.0.0.1 - - [27/Mar/2026 18:30:56] "GET /api/ac/status HTTP/1.1" 200 -
+127.0.0.1 - - [27/Mar/2026 18:31:10] "GET /api/ac/status HTTP/1.1" 200 -
+/Users/sergiosette/.pyenv/versions/3.12.2/lib/python3.12/multiprocessing/resource_tracker.py:254: UserWarning: resource_tracker: There appear to be 1 leaked semaphore objects to clean up at shutdown
+  warnings.warn('resource_tracker: There appear to be %d '
+/Users/sergiosette/.pyenv/versions/3.12.2/lib/python3.12/multiprocessing/resource_tracker.py:254: UserWarning: resource_tracker: There appear to be 1 leaked semaphore objects to clean up at shutdown
+  warnings.warn('resource_tracker: There appear to be %d '

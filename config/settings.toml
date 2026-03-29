@@ -1,0 +1,24 @@
+[info]
+projeto = "S7 Smart Home"
+versao = "1.0.0"
+
+[ac]
+nome = "Hub IR Nova Digital"
+id = "ebe5d9ddb4ba033b3dmpx6"
+ip = "192.168.3.162"
+key = "OO{N}yM@+=yos9HF"
+version = 3.4
+ir_head = "010f06000000000005000f002f007d003f07d0"
+dp_index_ir = 201
+
+[ventilador]
+id = "ebadc7e891dda09114tpai"
+key = "a00#ckS<GC?O<1ny"
+ip = "192.168.3.247"
+version = 3.5
+
+[tomada]
+id = "eb687cb635b91df65cxrnc"
+key = "@/CwuoqWLHglmV:."
+ip = "192.168.3.219"
+version = 3.4

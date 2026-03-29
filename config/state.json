@@ -1,0 +1,6 @@
+{
+    "ventilador_ligado": false,
+    "ac_ligado": false,
+    "ac_temperatura": 19,
+    "tomada_ligada": false
+}
